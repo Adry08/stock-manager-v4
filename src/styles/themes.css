@@ -1,0 +1,313 @@
+/* src/styles/themes.css */
+
+:root {
+  --transition-default: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 1.5rem;
+}
+
+/* ============================================
+   THEME 1: OCEAN (CLAIR)
+   ============================================ */
+[data-theme="ocean"] {
+  --primary: #0066FF;
+  --primary-hover: #0052CC;
+  --primary-light: #E8F0FF;
+  --secondary: #6C63FF;
+  --secondary-hover: #5A52D5;
+  --accent: #00C2FF;
+  
+  --bg-primary: #F8FAFE;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F1F5F9;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  
+  --text-primary: #1A2C3E;
+  --text-secondary: #5A6E8A;
+  --text-muted: #8BA0BC;
+  
+  --success: #00C853;
+  --success-light: #E8F8F0;
+  --warning: #FFB300;
+  --warning-light: #FFF8E8;
+  --error: #FF3B30;
+  --error-light: #FFEBEE;
+  --info: #00B8D4;
+  --info-light: #E8F8FC;
+  
+  --border: #E2E8F0;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 30px rgba(0, 102, 255, 0.15);
+  
+  --gradient-primary: linear-gradient(135deg, #0066FF 0%, #6C63FF 100%);
+  --gradient-hero: linear-gradient(135deg, #0066FF 0%, #00C2FF 100%);
+}
+
+/* ============================================
+   THEME 2: SUNSET (CLAIR - CHAUD)
+   ============================================ */
+[data-theme="sunset"] {
+  --primary: #FF6B35;
+  --primary-hover: #E55A2B;
+  --primary-light: #FFF0E8;
+  --secondary: #F7C35C;
+  --secondary-hover: #E5B04A;
+  --accent: #4ECDC4;
+  
+  --bg-primary: #FFF9F5;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #FFF0E8;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  
+  --text-primary: #2D1B11;
+  --text-secondary: #8B6B5A;
+  --text-muted: #BAA18F;
+  
+  --success: #2ECC71;
+  --success-light: #E8F8F0;
+  --warning: #FFB300;
+  --warning-light: #FFF8E8;
+  --error: #E74C3C;
+  --error-light: #FDEDEC;
+  --info: #3498DB;
+  --info-light: #EBF5FB;
+  
+  --border: #FFE0D4;
+  --shadow: 0 4px 20px rgba(255, 107, 53, 0.1);
+  --shadow-hover: 0 8px 30px rgba(255, 107, 53, 0.2);
+  
+  --gradient-primary: linear-gradient(135deg, #FF6B35 0%, #F7C35C 100%);
+  --gradient-hero: linear-gradient(135deg, #FF6B35 0%, #4ECDC4 100%);
+}
+
+/* ============================================
+   THEME 3: GALAXY (SOMBRE)
+   ============================================ */
+[data-theme="galaxy"] {
+  --primary: #9B59B6;
+  --primary-hover: #8E44AD;
+  --primary-light: #2C1A3A;
+  --secondary: #3498DB;
+  --secondary-hover: #2980B9;
+  --accent: #E74C3C;
+  
+  --bg-primary: #0F0F1A;
+  --bg-secondary: #1A1A2E;
+  --bg-tertiary: #16213E;
+  --bg-glass: rgba(26, 26, 46, 0.8);
+  
+  --text-primary: #ECF0F1;
+  --text-secondary: #BDC3C7;
+  --text-muted: #7F8C8D;
+  
+  --success: #2ECC71;
+  --success-light: #1A3A2A;
+  --warning: #F39C12;
+  --warning-light: #3A2E1A;
+  --error: #E74C3C;
+  --error-light: #3A1A1A;
+  --info: #1ABC9C;
+  --info-light: #1A3A3A;
+  
+  --border: #2C3E50;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-hover: 0 8px 30px rgba(155, 89, 182, 0.2);
+  
+  --gradient-primary: linear-gradient(135deg, #9B59B6 0%, #3498DB 100%);
+  --gradient-hero: linear-gradient(135deg, #9B59B6 0%, #E74C3C 100%);
+}
+
+/* ============================================
+   THEME 4: MINT (CLAIR - FRAIS)
+   ============================================ */
+[data-theme="mint"] {
+  --primary: #00B894;
+  --primary-hover: #00997A;
+  --primary-light: #E0F7F0;
+  --secondary: #55EFC4;
+  --secondary-hover: #44D4AC;
+  --accent: #FF7675;
+  
+  --bg-primary: #F0FFF4;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #E8F8F0;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  
+  --text-primary: #2D3436;
+  --text-secondary: #636E72;
+  --text-muted: #B2BEC3;
+  
+  --success: #00B894;
+  --success-light: #E0F7F0;
+  --warning: #FDCB6E;
+  --warning-light: #FFF8E8;
+  --error: #FF7675;
+  --error-light: #FFEBEE;
+  --info: #74B9FF;
+  --info-light: #E8F8FC;
+  
+  --border: #D4F1E8;
+  --shadow: 0 4px 20px rgba(0, 184, 148, 0.1);
+  --shadow-hover: 0 8px 30px rgba(0, 184, 148, 0.15);
+  
+  --gradient-primary: linear-gradient(135deg, #00B894 0%, #55EFC4 100%);
+  --gradient-hero: linear-gradient(135deg, #00B894 0%, #FF7675 100%);
+}
+
+/* ============================================
+   THEME 5: ROYAL (CLAIR - ÉLÉGANT)
+   ============================================ */
+[data-theme="royal"] {
+  --primary: #7C3AED;
+  --primary-hover: #6D28D9;
+  --primary-light: #EDE9FE;
+  --secondary: #F43F5E;
+  --secondary-hover: #E11D48;
+  --accent: #FBBF24;
+  
+  --bg-primary: #FAF5FF;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F3E8FF;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  
+  --text-primary: #1E1B4B;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+  
+  --success: #10B981;
+  --success-light: #E8F8F0;
+  --warning: #F59E0B;
+  --warning-light: #FFF8E8;
+  --error: #EF4444;
+  --error-light: #FFEBEE;
+  --info: #3B82F6;
+  --info-light: #E8F8FC;
+  
+  --border: #E9D5FF;
+  --shadow: 0 4px 20px rgba(124, 58, 237, 0.1);
+  --shadow-hover: 0 8px 30px rgba(124, 58, 237, 0.15);
+  
+  --gradient-primary: linear-gradient(135deg, #7C3AED 0%, #F43F5E 100%);
+  --gradient-hero: linear-gradient(135deg, #7C3AED 0%, #FBBF24 100%);
+}
+
+/* ============================================
+   THEME 6: CHAMELEON (AUTO - CLAIR/SOMBRE)
+   ============================================ */
+[data-theme="chameleon"] {
+  /* Mode clair par défaut */
+  --primary: #0066FF;
+  --primary-hover: #0052CC;
+  --primary-light: #E8F0FF;
+  --secondary: #6C63FF;
+  --accent: #00C2FF;
+  
+  --bg-primary: #F8FAFE;
+  --bg-secondary: #FFFFFF;
+  --bg-tertiary: #F1F5F9;
+  --bg-glass: rgba(255, 255, 255, 0.7);
+  
+  --text-primary: #1A2C3E;
+  --text-secondary: #5A6E8A;
+  --text-muted: #8BA0BC;
+  
+  --success: #00C853;
+  --success-light: #E8F8F0;
+  --warning: #FFB300;
+  --warning-light: #FFF8E8;
+  --error: #FF3B30;
+  --error-light: #FFEBEE;
+  --info: #00B8D4;
+  
+  --border: #E2E8F0;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 30px rgba(0, 102, 255, 0.15);
+  
+  --gradient-primary: linear-gradient(135deg, #0066FF 0%, #6C63FF 100%);
+  --gradient-hero: linear-gradient(135deg, #0066FF 0%, #00C2FF 100%);
+}
+
+/* Mode sombre automatique pour chameleon */
+@media (prefers-color-scheme: dark) {
+  [data-theme="chameleon"] {
+    --primary: #9B59B6;
+    --primary-hover: #8E44AD;
+    --primary-light: #2C1A3A;
+    --secondary: #3498DB;
+    --accent: #E74C3C;
+    
+    --bg-primary: #0F0F1A;
+    --bg-secondary: #1A1A2E;
+    --bg-tertiary: #16213E;
+    --bg-glass: rgba(26, 26, 46, 0.8);
+    
+    --text-primary: #ECF0F1;
+    --text-secondary: #BDC3C7;
+    --text-muted: #7F8C8D;
+    
+    --success: #2ECC71;
+    --success-light: #1A3A2A;
+    --warning: #F39C12;
+    --warning-light: #3A2E1A;
+    --error: #E74C3C;
+    --error-light: #3A1A1A;
+    --info: #1ABC9C;
+    
+    --border: #2C3E50;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    --shadow-hover: 0 8px 30px rgba(155, 89, 182, 0.2);
+    
+    --gradient-primary: linear-gradient(135deg, #9B59B6 0%, #3498DB 100%);
+    --gradient-hero: linear-gradient(135deg, #9B59B6 0%, #E74C3C 100%);
+  }
+}
+
+/* ============================================
+   STYLES GLOBAUX
+   ============================================ */
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Classes utilitaires */
+.bg-primary-light {
+  background: var(--primary-light);
+}
+
+.bg-success-light {
+  background: var(--success-light);
+}
+
+.bg-warning-light {
+  background: var(--warning-light);
+}
+
+.bg-error-light {
+  background: var(--error-light);
+}
+
+.bg-info-light {
+  background: var(--info-light);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.border-theme {
+  border-color: var(--border);
+}
+
+/* Glass effect */
+.glass {
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

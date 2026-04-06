@@ -1,0 +1,210 @@
+/* src/app/globals.css */
+@import "tailwindcss";
+@import "../styles/responsive.css";
+
+/* Base */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: var(--font-size-base);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.5s ease-out forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out forwards;
+}
+
+.animation-delay-100 {
+  animation-delay: 100ms;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-tertiary);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+/* Selection */
+::selection {
+  background: var(--primary);
+  color: white;
+}
+
+/* Animation pour l'indicateur actif */
+.nav-indicator {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Effet hover sur les liens */
+.nav-link {
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover .nav-icon {
+  transform: scale(1.1);
+}
+
+/* Animations pour le menu */
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.25s cubic-bezier(0.2, 0.9, 0.4, 1.1) forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.2s ease-out forwards;
+}
+
+/* Backdrop flou */
+.backdrop-blur-sm {
+  backdrop-filter: blur(4px);
+}
+
+/* src/app/globals.css - Ajoute à la fin */
+
+/* ============================================
+   SAFE ZONES - iPhone Notch, Dynamic Island, Android
+   ============================================ */
+
+/* Safe zone en haut (pour les notchs) */
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Safe zone en bas (pour la barre d'accueil) */
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Safe zone à gauche (pour certains appareils) */
+.safe-left {
+  padding-left: env(safe-area-inset-left);
+}
+
+/* Safe zone à droite (pour certains appareils) */
+.safe-right {
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Version complète pour les éléments fixes */
+.safe-area-inset {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+/* Ajustement du contenu principal pour ne pas être caché par la bottom nav */
+@media (max-width: 1024px) {
+  .main-content-safe {
+    padding-bottom: calc(4rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* Fallback pour les navigateurs qui ne supportent pas env() */
+@supports not (padding-top: env(safe-area-inset-top)) {
+  .safe-top {
+    padding-top: 20px;
+  }
+  
+  .safe-bottom {
+    padding-bottom: 20px;
+  }
+}
+
+/* Animation shake pour les erreurs */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-2px); }
+  20%, 40%, 60%, 80% { transform: translateX(2px); }
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* src/app/globals.css - Ajouter à la fin */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.2s ease-out forwards;
+}
